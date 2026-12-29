@@ -38,9 +38,6 @@ I’m a front-end developer working across the **MERN stack**, with **8 years** 
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ParhamPK03/ParhamPK03/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ParhamPK03/ParhamPK03/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
-</picture>
+<img src="./assets/orbit.svg" width="100%" alt="My tech stack orbiting MERN" />
 
 </div>
